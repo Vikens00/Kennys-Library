@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kenny's Library — Anime Rankings</title>
+  <meta name="description" content="Biblioteca personal de animes rankeados sin piedad por Kenny.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ── Hero ── -->
+  <header class="hero">
+    <!-- Decorative glowing blobs -->
+    <div class="hero__blob hero__blob--1" aria-hidden="true"></div>
+    <div class="hero__blob hero__blob--2" aria-hidden="true"></div>
+    <div class="hero__blob hero__blob--3" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <h1 class="hero__title">Kenny's Library</h1>
+      <p class="hero__subtitle">Animes que he visto, rankeados sin piedad</p>
+      <div class="hero__line" aria-hidden="true">
+        <span></span>
+        <em>呪術廻戦</em>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── Stats Bar ── -->
+  <section class="stats-bar" aria-label="Estadísticas de la biblioteca">
+    <span id="stat-count">— animes vistos</span>
+    <span class="stats-sep" aria-hidden="true">·</span>
+    <span id="stat-avg">Promedio —/10</span>
+    <span class="stats-sep stats-sep--edit" aria-hidden="true" style="display:none">·</span>
+    <span id="unsaved-indicator" class="unsaved-indicator" hidden>⚠ Cambios sin exportar</span>
+  </section>
+
+  <!-- ── Controls ── -->
+  <section class="controls" aria-label="Filtros y ordenación">
+    <!-- Search -->
+    <div class="search-wrap">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+      </svg>
+      <input
+        id="search"
+        type="search"
+        placeholder="Buscar anime o género..."
+        aria-label="Buscar anime"
+        autocomplete="off"
+        spellcheck="false"
+      >
+    </div>
+
+    <!-- Sort -->
+    <select id="sort-select" aria-label="Ordenar por">
+      <option value="myRating-desc">Mi nota ↓</option>
+      <option value="myRating-asc">Mi nota ↑</option>
+      <option value="imdb-desc">IMDb ↓</option>
+      <option value="imdb-asc">IMDb ↑</option>
+      <option value="year-desc">Más reciente</option>
+      <option value="year-asc">Más antiguo</option>
+      <option value="alpha">A → Z</option>
+    </select>
+
+    <!-- Tier filters -->
+    <div class="tier-filters" role="group" aria-label="Filtrar por tier">
+      <button class="tier-btn active" data-tier="All">Todos</button>
+      <button class="tier-btn" data-tier="Top Tier">Top Tier</button>
+      <button class="tier-btn" data-tier="Recomendado">Recomendado</button>
+      <button class="tier-btn" data-tier="Mid">Mid</button>
+      <button class="tier-btn" data-tier="Meh">Meh</button>
+    </div>
+  </section>
+
+  <!-- ── Anime Grid ── -->
+  <main id="anime-grid" class="anime-grid" aria-label="Biblioteca de animes" aria-live="polite">
+    <!-- Cards are injected by script.js -->
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer class="footer">
+    Curado por <span>Kenny</span> &nbsp;·&nbsp; <span>2026</span>
+  </footer>
+
+  <!-- ── Floating Edit Button (hidden until admin mode active) ── -->
+  <button id="edit-toggle" class="edit-toggle" aria-label="Activar modo edición" hidden>
+    ✏️ Editar
+  </button>
+
+  <!-- ── Admin badge (hidden until admin mode active) ── -->
+  <button id="admin-badge" class="admin-badge" aria-label="Desactivar modo admin" title="Click para salir del modo admin" hidden>
+    🔓 ADMIN
+  </button>
+
+  <!-- ── Edit Mode Toolbar (hidden by default) ── -->
+  <div id="edit-toolbar" class="edit-toolbar" hidden>
+    <button id="btn-add" class="edit-toolbar__btn edit-toolbar__btn--add">➕ Añadir anime</button>
+    <button id="btn-export" class="edit-toolbar__btn">📥 Exportar JSON</button>
+    <button id="btn-restore" class="edit-toolbar__btn edit-toolbar__btn--danger">🔄 Restaurar desde JSON</button>
+  </div>
+
+  <!-- ── Jikan Search Modal ── -->
+  <div id="jikan-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <div class="modal__header">
+        <h2 class="modal__title" id="modal-title">Buscar en MyAnimeList</h2>
+        <button id="btn-modal-close" class="modal__close" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="modal__body">
+        <div class="modal__search-row">
+          <input id="jikan-query" type="search" placeholder="Ej: Berserk, Vinland Saga…" autocomplete="off" spellcheck="false">
+          <button id="btn-modal-search" class="modal__btn">Buscar</button>
+        </div>
+        <p id="jikan-status" class="modal__status"></p>
+        <div id="jikan-results"></div>
+      </div>
+      <div class="modal__footer">
+        <button id="btn-modal-skip" class="modal__btn modal__btn--secondary" style="width:100%">
+          Saltar y crear entrada vacía
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
