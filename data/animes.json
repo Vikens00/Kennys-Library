@@ -3,104 +3,891 @@
     "title": "Jujutsu Kaisen",
     "year": 2020,
     "poster": "https://via.placeholder.com/300x450/1a0a2e/B026FF?text=JJK",
-    "malId": 40748,
-    "episodes": 24,
-    "seasons": 2,
-    "myRating": 9.5,
+    "myRating": 9.2,
     "imdbRating": 8.6,
-    "genres": ["Action", "Supernatural", "Shounen"],
+    "genres": [
+      "Action",
+      "Supernatural",
+      "Shounen"
+    ],
     "verdict": "Animación brutal, fights peak. Imprescindible.",
-    "tier": "Top Tier"
+    "tier": "Top Tier",
+    "malId": 40748
   },
   {
     "title": "Attack on Titan",
     "year": 2013,
     "poster": "https://via.placeholder.com/300x450/0a1a0a/B026FF?text=AoT",
-    "malId": 16498,
-    "episodes": 87,
-    "seasons": 4,
     "myRating": 9.8,
-    "imdbRating": 9.0,
-    "genres": ["Action", "Drama", "Dark Fantasy"],
+    "imdbRating": 9,
+    "genres": [
+      "Action",
+      "Drama",
+      "Dark Fantasy"
+    ],
     "verdict": "La mejor historia del medio. Cada arco supera al anterior.",
-    "tier": "Top Tier"
+    "tier": "Top Tier",
+    "malId": 16498
   },
   {
     "title": "Death Note",
     "year": 2006,
     "poster": "https://via.placeholder.com/300x450/0a0a1a/B026FF?text=Death+Note",
-    "malId": 1535,
-    "episodes": 37,
-    "seasons": 1,
-    "myRating": 9.2,
-    "imdbRating": 9.0,
-    "genres": ["Thriller", "Psychological", "Mystery"],
+    "myRating": 9.3,
+    "imdbRating": 9,
+    "genres": [
+      "Thriller",
+      "Psychological",
+      "Mystery"
+    ],
     "verdict": "El duelo mental entre Light y L es insuperable. Clásico eterno.",
-    "tier": "Top Tier"
-  },
-  {
-    "title": "Frieren: Beyond Journey's End",
-    "year": 2023,
-    "poster": "https://via.placeholder.com/300x450/0a1a1a/B026FF?text=Frieren",
-    "malId": 52991,
-    "episodes": 28,
-    "seasons": 1,
-    "myRating": 9.7,
-    "imdbRating": 8.7,
-    "genres": ["Fantasy", "Adventure", "Slice of Life"],
-    "verdict": "Poesía animada. Te hace sentir el peso del tiempo como ninguna otra.",
-    "tier": "Top Tier"
+    "tier": "Top Tier",
+    "malId": 1535
   },
   {
     "title": "Demon Slayer",
     "year": 2019,
     "poster": "https://via.placeholder.com/300x450/1a0a0a/B026FF?text=Demon+Slayer",
-    "malId": 38000,
-    "episodes": 44,
-    "seasons": 4,
-    "myRating": 8.5,
+    "myRating": 9.2,
     "imdbRating": 8.7,
-    "genres": ["Action", "Supernatural", "Shounen"],
+    "genres": [
+      "Action",
+      "Supernatural",
+      "Shounen"
+    ],
     "verdict": "La animación de ufotable es otro nivel. La historia es más simple, pero visualmente impecable.",
-    "tier": "Recomendado"
+    "tier": "Recomendado",
+    "malId": 38000
   },
   {
     "title": "Fullmetal Alchemist: Brotherhood",
     "year": 2009,
     "poster": "https://via.placeholder.com/300x450/1a1a0a/B026FF?text=FMAB",
-    "malId": 5114,
-    "episodes": 64,
-    "seasons": 1,
-    "myRating": 10.0,
+    "myRating": 8.6,
     "imdbRating": 9.1,
-    "genres": ["Action", "Adventure", "Drama"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
     "verdict": "Perfecto. No hay otro adjetivo. La obra maestra absoluta del anime.",
-    "tier": "Top Tier"
+    "tier": "Top Tier",
+    "malId": 5114
   },
   {
     "title": "Hunter x Hunter",
     "year": 2011,
     "poster": "https://via.placeholder.com/300x450/0a1a0e/B026FF?text=HxH",
-    "malId": 11061,
-    "episodes": 148,
-    "seasons": 1,
-    "myRating": 9.3,
-    "imdbRating": 9.0,
-    "genres": ["Action", "Adventure", "Shounen"],
+    "myRating": 9.5,
+    "imdbRating": 9,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Shounen"
+    ],
     "verdict": "El arco de Chimera Ant es la cumbre narrativa del shounen. Punto.",
-    "tier": "Top Tier"
+    "tier": "Top Tier",
+    "malId": 11061
   },
   {
     "title": "One Punch Man",
     "year": 2015,
     "poster": "https://via.placeholder.com/300x450/1a0a1a/B026FF?text=OPM",
-    "malId": 30276,
-    "episodes": 24,
-    "seasons": 2,
-    "myRating": 8.8,
+    "myRating": 7.5,
     "imdbRating": 8.8,
-    "genres": ["Action", "Comedy", "Superhero"],
+    "genres": [
+      "Action",
+      "Comedy",
+      "Superhero"
+    ],
     "verdict": "La temporada 1 es comedia + acción perfecta. Saitama es un concepto.",
+    "tier": "Recomendado",
+    "malId": 30276
+  },
+  {
+    "title": "Berserk",
+    "year": 1997,
+    "malId": 33,
+    "poster": "https://cdn.myanimelist.net/images/anime/1384/119988l.jpg",
+    "myRating": 9,
+    "imdbRating": 8.6,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Horror"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Blue Lock",
+    "year": 2022,
+    "malId": 49596,
+    "poster": "https://cdn.myanimelist.net/images/anime/1258/126929l.jpg",
+    "myRating": 8.1,
+    "imdbRating": 8.1,
+    "genres": [
+      "Sports"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Vinland Saga",
+    "year": 2019,
+    "malId": 37521,
+    "poster": "https://cdn.myanimelist.net/images/anime/1500/103005l.jpg",
+    "myRating": 10,
+    "imdbRating": 8.8,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "One Piece",
+    "year": 1999,
+    "malId": 21,
+    "poster": "https://cdn.myanimelist.net/images/anime/1244/138851l.jpg",
+    "myRating": 9.5,
+    "imdbRating": 8.7,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Bleach",
+    "year": 2004,
+    "malId": 269,
+    "poster": "https://cdn.myanimelist.net/images/anime/1541/147774l.jpg",
+    "episodes": 366,
+    "seasons": null,
+    "myRating": 9,
+    "imdbRating": 8,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Supernatural"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Terror in Resonance",
+    "year": 2014,
+    "malId": 23283,
+    "poster": "https://cdn.myanimelist.net/images/anime/1417/117422l.jpg",
+    "episodes": 11,
+    "seasons": null,
+    "myRating": 8.8,
+    "imdbRating": 8.1,
+    "genres": [
+      "Mystery",
+      "Suspense"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Seraph of the End: Vampire Reign",
+    "year": 2015,
+    "malId": 26243,
+    "poster": "https://cdn.myanimelist.net/images/anime/1879/148979l.jpg",
+    "episodes": 12,
+    "seasons": null,
+    "myRating": 7.8,
+    "imdbRating": 7.5,
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Blue Exorcist",
+    "year": 2011,
+    "malId": 9919,
+    "poster": "https://cdn.myanimelist.net/images/anime/10/75195l.jpg",
+    "episodes": 25,
+    "seasons": null,
+    "myRating": 7.8,
+    "imdbRating": 7.5,
+    "genres": [
+      "Action",
+      "Supernatural"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Takopi's Original Sin",
+    "year": 2025,
+    "malId": 60489,
+    "poster": "https://cdn.myanimelist.net/images/anime/1182/149879l.jpg",
+    "episodes": 6,
+    "seasons": null,
+    "myRating": 9.1,
+    "imdbRating": 8.8,
+    "genres": [
+      "Drama",
+      "Sci-Fi"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Sword Art Online",
+    "year": 2012,
+    "malId": 11757,
+    "poster": "https://cdn.myanimelist.net/images/anime/11/39717l.jpg",
+    "episodes": 25,
+    "seasons": null,
+    "myRating": 8,
+    "imdbRating": 7.2,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Romance"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Re:ZERO -Starting Life in Another World-",
+    "year": 2016,
+    "malId": 31240,
+    "poster": "https://cdn.myanimelist.net/images/anime/1522/128039l.jpg",
+    "episodes": 25,
+    "seasons": null,
+    "myRating": 8.3,
+    "imdbRating": 8.3,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Suspense"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Cyberpunk: Edgerunners",
+    "year": 2022,
+    "malId": 42310,
+    "poster": "https://cdn.myanimelist.net/images/anime/1818/126435l.jpg",
+    "episodes": 10,
+    "seasons": null,
+    "myRating": 8.5,
+    "imdbRating": 8.6,
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Naruto",
+    "year": 2002,
+    "malId": 20,
+    "poster": "https://cdn.myanimelist.net/images/anime/1141/142503l.jpg",
+    "episodes": 220,
+    "seasons": null,
+    "myRating": 9.5,
+    "imdbRating": 8,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "My Hero Academia",
+    "year": 2016,
+    "malId": 31964,
+    "poster": "https://cdn.myanimelist.net/images/anime/10/78745l.jpg",
+    "episodes": 13,
+    "seasons": null,
+    "myRating": 7.8,
+    "imdbRating": 7.8,
+    "genres": [
+      "Action"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Tokyo Ghoul",
+    "year": 2014,
+    "malId": 22319,
+    "poster": "https://cdn.myanimelist.net/images/anime/1498/134443l.jpg",
+    "episodes": 12,
+    "seasons": null,
+    "myRating": 8.8,
+    "imdbRating": 7.8,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Horror",
+      "Suspense"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "No Game, No Life",
+    "year": 2014,
+    "malId": 19815,
+    "poster": "https://cdn.myanimelist.net/images/anime/1074/111944l.jpg",
+    "episodes": 12,
+    "seasons": null,
+    "myRating": 8.5,
+    "imdbRating": 8,
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Ecchi"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Noragami",
+    "year": 2014,
+    "malId": 20507,
+    "poster": "https://cdn.myanimelist.net/images/anime/1886/128266l.jpg",
+    "episodes": 12,
+    "seasons": null,
+    "myRating": 8.4,
+    "imdbRating": 7.9,
+    "genres": [
+      "Action",
+      "Supernatural"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "The Future Diary",
+    "year": 2011,
+    "malId": 10620,
+    "poster": "https://cdn.myanimelist.net/images/anime/13/33465l.jpg",
+    "episodes": 26,
+    "seasons": null,
+    "myRating": 7.5,
+    "imdbRating": 7.4,
+    "genres": [
+      "Action",
+      "Supernatural",
+      "Suspense"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Cowboy Bebop",
+    "year": 1998,
+    "malId": 1,
+    "poster": "https://cdn.myanimelist.net/images/anime/4/19644l.jpg",
+    "episodes": 26,
+    "seasons": null,
+    "myRating": 7.7,
+    "imdbRating": 8.8,
+    "genres": [
+      "Action",
+      "Award Winning",
+      "Sci-Fi"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Parasyte: The Maxim",
+    "year": 2014,
+    "malId": 22535,
+    "poster": "https://cdn.myanimelist.net/images/anime/3/73178l.jpg",
+    "episodes": 24,
+    "seasons": null,
+    "myRating": 8.6,
+    "imdbRating": 8.3,
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi",
+      "Suspense"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Chainsaw Man",
+    "year": 2022,
+    "malId": 44511,
+    "poster": "https://cdn.myanimelist.net/images/anime/1806/126216l.jpg",
+    "episodes": 12,
+    "seasons": null,
+    "myRating": 9.1,
+    "imdbRating": 8.4,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "JoJo's Bizarre Adventure (2012)",
+    "year": 2012,
+    "malId": 14719,
+    "poster": "https://cdn.myanimelist.net/images/anime/3/40409l.jpg",
+    "episodes": 26,
+    "seasons": null,
+    "myRating": 7.4,
+    "imdbRating": 7.9,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Supernatural"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Kill la Kill",
+    "year": 2013,
+    "malId": 18679,
+    "poster": "https://cdn.myanimelist.net/images/anime/1464/111943l.jpg",
+    "episodes": 24,
+    "seasons": null,
+    "myRating": 7.2,
+    "imdbRating": 8,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy",
+      "Ecchi"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Fairy Tail",
+    "year": 2009,
+    "malId": 6702,
+    "poster": "https://cdn.myanimelist.net/images/anime/5/18179l.jpg",
+    "episodes": 175,
+    "seasons": null,
+    "myRating": 8.5,
+    "imdbRating": 7.6,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "DARLING in the FRANXX",
+    "year": 2018,
+    "malId": 35849,
+    "poster": "https://cdn.myanimelist.net/images/anime/1614/90408l.jpg",
+    "episodes": 24,
+    "seasons": null,
+    "myRating": 6.7,
+    "imdbRating": 7.2,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Sci-Fi"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Overlord",
+    "year": 2015,
+    "malId": 29803,
+    "poster": "https://cdn.myanimelist.net/images/anime/1945/136600l.jpg",
+    "episodes": 13,
+    "seasons": null,
+    "myRating": 8.4,
+    "imdbRating": 7.9,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "That Time I Got Reincarnated as a Slime",
+    "year": 2018,
+    "malId": 37430,
+    "poster": "https://cdn.myanimelist.net/images/anime/1069/123309l.jpg",
+    "episodes": 24,
+    "seasons": null,
+    "myRating": 8,
+    "imdbRating": 8.1,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Kakegurui",
+    "year": 2017,
+    "malId": 34933,
+    "poster": "https://cdn.myanimelist.net/images/anime/3/86578l.jpg",
+    "episodes": 12,
+    "seasons": null,
+    "myRating": 7,
+    "imdbRating": 7.2,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Suspense"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Fate/stay night [Unlimited Blade Works]",
+    "year": 2014,
+    "malId": 22297,
+    "poster": "https://cdn.myanimelist.net/images/anime/12/67333l.jpg",
+    "episodes": 12,
+    "seasons": null,
+    "myRating": 8.2,
+    "imdbRating": 8.2,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Mushoku Tensei: Jobless Reincarnation",
+    "year": 2021,
+    "malId": 39535,
+    "poster": "https://cdn.myanimelist.net/images/anime/1530/117776l.jpg",
+    "episodes": 11,
+    "seasons": null,
+    "myRating": 8.5,
+    "imdbRating": 8.3,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Ecchi"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Tokyo Revengers",
+    "year": 2021,
+    "malId": 42249,
+    "poster": "https://cdn.myanimelist.net/images/anime/1839/122012l.jpg",
+    "episodes": 24,
+    "seasons": null,
+    "myRating": 7.5,
+    "imdbRating": 7.8,
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Devilman: Crybaby",
+    "year": 2018,
+    "malId": 35120,
+    "poster": "https://cdn.myanimelist.net/images/anime/2/89973l.jpg",
+    "episodes": 10,
+    "seasons": null,
+    "myRating": 8,
+    "imdbRating": 7.7,
+    "genres": [
+      "Action",
+      "Avant Garde",
+      "Horror",
+      "Supernatural"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Guilty Crown",
+    "year": 2011,
+    "malId": 10793,
+    "poster": "https://cdn.myanimelist.net/images/anime/1566/133912l.jpg",
+    "episodes": 22,
+    "seasons": null,
+    "myRating": 7,
+    "imdbRating": 7.4,
+    "genres": [
+      "Drama",
+      "Sci-Fi"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "The Seven Deadly Sins",
+    "year": 2014,
+    "malId": 23755,
+    "poster": "https://cdn.myanimelist.net/images/anime/8/65409l.jpg",
+    "episodes": 24,
+    "seasons": null,
+    "myRating": 7,
+    "imdbRating": 7.6,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Log Horizon",
+    "year": 2013,
+    "malId": 17265,
+    "poster": "https://cdn.myanimelist.net/images/anime/5/84004l.jpg",
+    "episodes": 25,
+    "seasons": null,
+    "myRating": 8.5,
+    "imdbRating": 7.9,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Solo Leveling",
+    "year": 2024,
+    "malId": 52299,
+    "poster": "https://cdn.myanimelist.net/images/anime/1801/142390l.jpg",
+    "episodes": 12,
+    "seasons": null,
+    "myRating": 9,
+    "imdbRating": 8.2,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Dragon Ball",
+    "year": 1986,
+    "malId": 223,
+    "poster": "https://cdn.myanimelist.net/images/anime/1887/92364l.jpg",
+    "episodes": 153,
+    "seasons": null,
+    "myRating": 8,
+    "imdbRating": 8,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Dragon Ball Z",
+    "year": 1989,
+    "malId": 813,
+    "poster": "https://cdn.myanimelist.net/images/anime/1277/142022l.jpg",
+    "episodes": 291,
+    "seasons": null,
+    "myRating": 8.5,
+    "imdbRating": 8.2,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Dragon Ball Super",
+    "year": 2015,
+    "malId": 30694,
+    "poster": "https://cdn.myanimelist.net/images/anime/7/74606l.jpg",
+    "episodes": 131,
+    "seasons": null,
+    "myRating": 7.9,
+    "imdbRating": 7.5,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Dragon Ball GT",
+    "year": 1996,
+    "malId": 225,
+    "poster": "https://cdn.myanimelist.net/images/anime/1262/93119l.jpg",
+    "episodes": 64,
+    "seasons": null,
+    "myRating": 7,
+    "imdbRating": 6.5,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "The Eminence in Shadow",
+    "year": 2022,
+    "malId": 48316,
+    "poster": "https://cdn.myanimelist.net/images/anime/1091/128729l.jpg",
+    "episodes": 20,
+    "seasons": null,
+    "myRating": 8.4,
+    "imdbRating": 8.2,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "K",
+    "year": 2012,
+    "malId": 14467,
+    "poster": "https://cdn.myanimelist.net/images/anime/3/47607l.jpg",
+    "episodes": 13,
+    "seasons": null,
+    "myRating": 7.7,
+    "imdbRating": 7.4,
+    "genres": [
+      "Action",
+      "Mystery"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Fighting Spirit",
+    "year": 2000,
+    "malId": 263,
+    "poster": "https://cdn.myanimelist.net/images/anime/4/86334l.jpg",
+    "episodes": 75,
+    "seasons": null,
+    "myRating": 8.9,
+    "imdbRating": 8.8,
+    "genres": [
+      "Sports"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Summer Time Rendering",
+    "year": 2022,
+    "malId": 47194,
+    "poster": "https://cdn.myanimelist.net/images/anime/1120/120796l.jpg",
+    "episodes": 25,
+    "seasons": null,
+    "myRating": 8.7,
+    "imdbRating": 8.5,
+    "genres": [
+      "Mystery",
+      "Supernatural",
+      "Suspense"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Heavenly Delusion",
+    "year": 2023,
+    "malId": 53393,
+    "poster": "https://cdn.myanimelist.net/images/anime/1121/133132l.jpg",
+    "episodes": 13,
+    "seasons": null,
+    "myRating": 8.3,
+    "imdbRating": 8.2,
+    "genres": [
+      "Adventure",
+      "Mystery",
+      "Sci-Fi"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Blast of Tempest",
+    "year": 2012,
+    "malId": 14075,
+    "poster": "https://cdn.myanimelist.net/images/anime/7/42453l.jpg",
+    "episodes": 24,
+    "seasons": null,
+    "myRating": 7.7,
+    "imdbRating": 7.9,
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Mystery"
+    ],
+    "verdict": "",
+    "tier": "Recomendado"
+  },
+  {
+    "title": "Aldnoah.Zero",
+    "year": 2014,
+    "malId": 22729,
+    "poster": "https://cdn.myanimelist.net/images/anime/7/60263l.jpg",
+    "episodes": 12,
+    "seasons": null,
+    "myRating": 7.9,
+    "imdbRating": 7.4,
+    "genres": [
+      "Sci-Fi"
+    ],
+    "verdict": "",
     "tier": "Recomendado"
   }
 ]
