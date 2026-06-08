@@ -118,8 +118,10 @@ function disableAdmin() {
   if (state.editMode) toggleEditMode();
   state.adminMode = false;
   sessionStorage.removeItem(SS_ADMIN_KEY);
-  document.getElementById('edit-toggle').hidden  = true;
-  document.getElementById('admin-badge').hidden  = true;
+  document.getElementById('edit-toggle').hidden   = true;
+  document.getElementById('admin-badge').hidden   = true;
+  document.getElementById('edit-toolbar').hidden  = true;
+  updateUnsavedIndicator();
 }
 
 function toggleAdmin() {
@@ -177,7 +179,7 @@ function loadFromStorage() {
 function updateUnsavedIndicator() {
   const indicator = document.getElementById('unsaved-indicator');
   const sep       = document.querySelector('.stats-sep--edit');
-  const differs   = JSON.stringify(allAnimes) !== JSON.stringify(jsonSource);
+  const differs   = state.adminMode && JSON.stringify(allAnimes) !== JSON.stringify(jsonSource);
   indicator.hidden = !differs;
   if (sep) sep.style.display = differs ? '' : 'none';
 }
